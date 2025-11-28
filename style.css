@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background: #69eb62;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Intro */
+.intro {
+    padding: 30px;
+    text-align: center;
+    background: #e0ffe0;
+}
+
+/* Sections */
+section {
+    padding: 25px 20px;
+}
+
+/* Class Schedule */
+.classes .class-box,
+.trainers .trainer,
+.plans .plan,
+.blog .post {
+    background: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 600px;
+    border-left: 4px solid #4CAF50;
+}
+
+/* Trainers */
+.trainer h3 {
+    margin: 0;
+}
+
+/* Membership Plans */
+.plans .plan p {
+    margin: 5px 0;
+}
+
+/* Blog Posts */
+.post {
+    border-left: 4px solid #2196F3;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
